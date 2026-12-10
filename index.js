@@ -468,7 +468,7 @@ client.on(Events.InteractionCreate, async interaction => {
                 "🧠 QUIZ - GEN.EU FRANCE"
               )
               .setDescription(
-                "Le quiz sur l'écologie dans ton quotidien est disponible !\n\n" +
+                "Le quiz GEN.EU est disponible !\n\n" +
                 '🔒 Les questions sont privées, personne ne voit tes réponses.\n\n' +
                 'Clique sur le bouton ci-dessous pour commencer 👇\n\n' +
                 '⏱️ Tu as 15 secondes par question.'
