@@ -1,105 +1,105 @@
 'use strict';
 
-// Quiz GEN.EU : les réflexes de fact-checking.
-// Inspiré des thèmes du live annoncé avec Aude Favre, sans en reproduire les échanges.
+// Quiz GEN.EU : rencontres, applis et séduction.
+// Inspiré du thème du dernier live, sans en reproduire les échanges.
 module.exports = [
   {
-    "question": "Une vidéo spectaculaire circule avec la légende « Ça vient d'arriver ». Quel est le meilleur premier réflexe ?",
+    "question": "Que désigne le « ghosting » dans une relation ?",
     "choices": [
-      "A. La partager avant qu'elle disparaisse",
-      "B. Chercher son origine, sa date et son lieu",
-      "C. Vérifier seulement le nombre de vues",
-      "D. Lire uniquement les commentaires"
+      "A. Faire une pause annoncée à l’avance",
+      "B. Couper le contact sans explication",
+      "C. Rencontrer quelqu’un par des amis",
+      "D. Discuter uniquement par messages vocaux"
     ],
     "answer": "B"
   },
   {
-    "question": "À quoi sert une recherche inversée d'image ?",
+    "question": "Sur une appli de rencontre, que signifie généralement un « match » ?",
     "choices": [
-      "A. À garantir qu'une photo n'a pas été retouchée",
-      "B. À identifier automatiquement toutes les personnes",
-      "C. À savoir combien de personnes croient à la publication",
-      "D. À retrouver d'autres apparitions de l'image et son contexte"
-    ],
-    "answer": "D"
-  },
-  {
-    "question": "Une photo est authentique, mais elle date de 2018 et accompagne une publication sur un événement de cette semaine. Que peut-on en conclure ?",
-    "choices": [
-      "A. Une vraie photo peut servir à présenter une information trompeuse",
-      "B. Une photo authentique rend forcément la publication fiable",
-      "C. Une image ancienne ne peut jamais être réutilisée",
-      "D. La date n'a aucune importance"
+      "A. Les deux personnes ont manifesté un intérêt réciproque",
+      "B. Les deux personnes sont désormais en couple",
+      "C. Une rencontre a forcément été organisée",
+      "D. Les deux personnes ont les mêmes intentions"
     ],
     "answer": "A"
   },
   {
-    "question": "Une capture d'écran attribue une déclaration à une personnalité. Comment la vérifier ?",
+    "question": "Que décrit le terme « situationship » ?",
     "choices": [
-      "A. Se fier au logo du média sur la capture",
-      "B. Compter les réactions sous le post",
-      "C. Retrouver l'interview, la vidéo ou la publication d'origine",
-      "D. Regarder si la phrase semble lui ressembler"
+      "A. Une relation exclusivement à distance",
+      "B. Une amitié qui dure depuis l’enfance",
+      "C. Un rendez-vous organisé par des proches",
+      "D. Une relation dont le statut ou les attentes restent flous"
+    ],
+    "answer": "D"
+  },
+  {
+    "question": "Dans les rencontres en ligne, qu’est-ce que le « catfishing » ?",
+    "choices": [
+      "A. Proposer un rendez-vous dans un lieu public",
+      "B. Prendre du temps avant de répondre",
+      "C. Utiliser une fausse identité pour tromper quelqu’un",
+      "D. Supprimer une application de rencontre"
     ],
     "answer": "C"
   },
   {
-    "question": "Un titre affirme : « Le nombre de cas a doublé ! ». Il passe en réalité de 2 à 4. Quelle lecture est correcte ?",
+    "question": "Dans une discussion sur les relations, une « red flag » désigne…",
     "choices": [
-      "A. Le nombre de cas a augmenté de 2 %",
-      "B. Il a augmenté de 100 %, mais cela représente 2 cas supplémentaires",
-      "C. Le nombre de cas a augmenté de 200 %",
-      "D. Le titre permet à lui seul de mesurer la gravité de la situation"
+      "A. Un signe qui peut alerter sur un comportement problématique",
+      "B. Une preuve certaine de compatibilité",
+      "C. Une obligation de mettre fin à toute discussion",
+      "D. Le fait de ne pas avoir les mêmes goûts musicaux"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Quel élément permet le mieux de savoir si deux personnes souhaitent une relation exclusive ?",
+    "choices": [
+      "A. Elles échangent tous les jours",
+      "B. Elles en ont discuté et se sont mises d’accord",
+      "C. Elles se suivent sur tous les réseaux",
+      "D. Elles ont eu plusieurs rendez-vous"
     ],
     "answer": "B"
   },
   {
-    "question": "Une information apparaît sur dix sites différents. Est-ce suffisant pour la confirmer ?",
+    "question": "Deux personnes ont un match. Que peut-on réellement en déduire ?",
     "choices": [
-      "A. Oui, dix sites ne peuvent pas se tromper",
-      "B. Oui, si leurs titres sont différents",
-      "C. Non, ils peuvent tous reprendre la même source non vérifiée",
-      "D. Non, une information publiée sur plusieurs sites est forcément fausse"
-    ],
-    "answer": "C"
-  },
-  {
-    "question": "Un compte vérifié partage une information. Qu'est-ce que son badge permet de conclure ?",
-    "choices": [
-      "A. Le badge ne garantit pas que cette information est exacte",
-      "B. Toutes ses publications ont été vérifiées par des journalistes",
-      "C. Le compte ne peut pas partager une image détournée",
-      "D. Il n'est plus nécessaire de vérifier ses sources"
-    ],
-    "answer": "A"
-  },
-  {
-    "question": "Un extrait de dix secondes semble montrer une personne disant le contraire de sa position habituelle. Que faire ?",
-    "choices": [
-      "A. Conclure immédiatement qu'elle ment",
-      "B. Vérifier seulement si sa voix est reconnaissable",
-      "C. Se fier au commentaire le plus aimé",
-      "D. Chercher la séquence complète et ce qui précède et suit l'extrait"
+      "A. Elles recherchent toutes les deux une relation sérieuse",
+      "B. Elles doivent se rencontrer",
+      "C. Elles se connaissent déjà suffisamment",
+      "D. Elles ont exprimé un intérêt, sans garantie sur la suite"
     ],
     "answer": "D"
   },
   {
-    "question": "Tu as des doutes sur une image qui pourrait avoir été générée par IA. Quelle méthode est la plus solide ?",
+    "question": "Une personne répond moins vite que d’habitude. Quelle affirmation est la plus juste ?",
     "choices": [
-      "A. Chercher uniquement des mains mal dessinées",
-      "B. Faire confiance à un détecteur d'IA sans autre vérification",
-      "C. Croiser son origine, son contexte et d'autres éléments vérifiables",
-      "D. Considérer qu'une image réaliste est forcément une photo"
+      "A. Elle n’est forcément plus intéressée",
+      "B. Elle cherche forcément à rendre l’autre jaloux",
+      "C. Le délai de réponse seul ne permet pas de connaître ses intentions",
+      "D. Ses horaires de connexion suffisent pour comprendre ce qu’elle ressent"
     ],
     "answer": "C"
   },
   {
-    "question": "Après plusieurs recherches, tu ne trouves pas de preuve suffisante pour confirmer ou réfuter un post. Que faire ?",
+    "question": "Tu veux publier une capture d’une conversation privée avec ton crush. Quel réflexe respecte le mieux sa vie privée ?",
     "choices": [
-      "A. Le déclarer faux parce qu'il reste un doute",
-      "B. Dire qu'il n'est pas vérifié et éviter de le relayer comme un fait",
-      "C. Le partager en ajoutant seulement un point d'interrogation",
-      "D. Choisir la version qui correspond le mieux à ton opinion"
+      "A. Lui demander son accord avant de la partager",
+      "B. La publier si son compte est public",
+      "C. La publier si tu caches uniquement sa photo",
+      "D. La partager sans demander dans un petit groupe"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Une personne accepte un rendez-vous. Qu’est-ce que cela signifie ?",
+    "choices": [
+      "A. Elle souhaite forcément une relation",
+      "B. Elle accepte ce rendez-vous, sans engagement sur la suite",
+      "C. Elle accepte automatiquement un contact physique",
+      "D. Elle ne peut plus changer d’avis"
     ],
     "answer": "B"
   }
